@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Translate | English to Hindi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-language"></i>
+                <h1>Neural<span>Translate</span></h1>
+            </div>
+            <p class="subtitle">English to Hindi Translation</p>
+        </header>
+
+        <main class="translator-card">
+            <div class="input-group">
+                <div class="language-label">
+                    <img src="https://flagcdn.com/w20/gb.png" alt="English">
+                    <span>English</span>
+                </div>
+                <textarea id="inputText" placeholder="Enter text to translate..." spellcheck="false"></textarea>
+                <div class="char-count">0 / 500</div>
+            </div>
+
+            <div class="exchange-icon">
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            </div>
+
+            <div class="output-group">
+                <div class="language-label">
+                    <img src="https://flagcdn.com/w20/in.png" alt="Hindi">
+                    <span>Hindi (हिंदी)</span>
+                </div>
+                <div class="output-area" id="outputText">
+                    <span class="placeholder-text">Translation will appear here...</span>
+                </div>
+                <div class="actions">
+                    <button id="copyBtn" class="icon-btn" title="Copy Translation">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                    <button id="speakBtn" class="icon-btn" title="Listen">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <div class="controls">
+            <button id="translateBtn" class="primary-btn">
+                <span>Translate</span>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Powered by Helsinki-NLP & MarianMT</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
